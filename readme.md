@@ -1,4 +1,4 @@
-# sys-tool (`minigrep`)
+# minigrep
 
 A native Linux command-line utility written in Rust that combines system diagnostics, systemd service management, and fast text searching into a single zero-dependency binary.
 
@@ -20,8 +20,8 @@ A native Linux command-line utility written in Rust that combines system diagnos
 Clone the repository and install the binary locally using Cargo:
 
 ```bash
-git clone https://github.com<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/ashwinkck/minigrep.git
+cd minigrep
 cargo install --path .
 ```
 
